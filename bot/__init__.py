@@ -1,0 +1,1 @@
+# VisionGirl Bot package initializer

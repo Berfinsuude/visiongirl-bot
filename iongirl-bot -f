@@ -1,0 +1,20 @@
+[0;1;32m●[0m visiongirl-bot.service - VisionGirl Telegram Bot
+     Loaded: loaded (/etc/systemd/system/visiongirl-bot.service; enabled; vendor preset: enabled)
+     Active: [0;1;32mactive (running)[0m since Tue 2025-11-18 16:33:00 UTC; 27min ago
+   Main PID: 1801 (python)
+      Tasks: 2 (limit: 154337)
+     Memory: 62.5M
+        CPU: 1.691s
+     CGroup: /system.slice/visiongirl-bot.service
+             └─1801 /root/visiongirl-bot/.venv/bin/python -m bot.main
+
+lis 18 16:41:12 xander636 python[1801]:     return await super()._do_post(
+lis 18 16:41:12 xander636 python[1801]:   File "/root/visiongirl-bot/.venv/lib/python3.10/site-packages/telegram/_bot.py", line 732, in _do_post
+lis 18 16:41:12 xander636 python[1801]:     result = await request.post(
+lis 18 16:41:12 xander636 python[1801]:   File "/root/visiongirl-bot/.venv/lib/python3.10/site-packages/telegram/request/_baserequest.py", line 198, in post
+lis 18 16:41:12 xander636 python[1801]:     result = await self._request_wrapper(
+lis 18 16:41:12 xander636 python[1801]:   File "/root/visiongirl-bot/.venv/lib/python3.10/site-packages/telegram/request/_baserequest.py", line 305, in _request_wrapper
+lis 18 16:41:12 xander636 python[1801]:     code, payload = await self.do_request(
+lis 18 16:41:12 xander636 python[1801]:   File "/root/visiongirl-bot/.venv/lib/python3.10/site-packages/telegram/request/_httpxrequest.py", line 303, in do_request
+lis 18 16:41:12 xander636 python[1801]:     raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+lis 18 16:41:12 xander636 python[1801]: telegram.error.NetworkError: httpx.ReadError:
